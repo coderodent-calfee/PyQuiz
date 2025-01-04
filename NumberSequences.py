@@ -98,7 +98,7 @@ def threeSumMulti( arr, target):
     return result % MOD
 
 
-def findPairs(nums, k):
+def find_pairs_that_diff_to(nums, k):
     """
     :type nums: List[int]
     :type k: int
@@ -222,12 +222,12 @@ def main():
 
     nums = [3,1,4,1,5]
     k = 2
-    # findPairs(nums, k)
+    # find_pairs_that_diff_to(nums, k)
 
 
     nums = [1,3,1,5,4]
     k = 0
-    findPairs(nums, k)
+    find_pairs_that_diff_to(nums, k)
     N = 3
     print(f"sum 1-{N} {arithmeticSequenceSum(N)}")
     N = 10

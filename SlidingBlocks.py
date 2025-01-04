@@ -180,6 +180,7 @@ def main():
     board = [["." for _ in range(N)] for _ in range(N)]
     print('\n'.join([' '.join(row) for row in board]))
 
+#todo: add  swap rows/columns, reverse rows/columns and rotate board 
 
 
 if __name__ == "__main__":
